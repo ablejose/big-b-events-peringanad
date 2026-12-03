@@ -1,0 +1,40 @@
+{
+  "slug": "big-b-events-peringanad",
+  "name": "BIG B Events",
+  "shortName": "BIG B",
+  "descriptor": "Event Management",
+  "address": "MUNDAPPALLY, Peringanad, Adoor, Keralam 691551",
+  "area": "MUNDAPPALLY",
+  "city": "Peringanad",
+  "district": "Pathanamthitta",
+  "region": "Kerala",
+  "postalCode": "691551",
+  "geo": {
+    "lat": 9.1379845,
+    "lng": 76.6983972
+  },
+  "mapsLink": "https://maps.google.com/?cid=7294304368734690006",
+  "phone": "+91 62381 88737",
+  "whatsapp": "916238188737",
+  "instagram": "https://www.instagram.com/_big_b_events_/profilecard/?igsh=OGxxenFkeG9qbGZt",
+  "hours": "Open 24 hours · all days",
+  "opens": "00:00",
+  "closes": "23:59",
+  "rating": 5,
+  "reviewCount": 3,
+  "reviews": [
+    {
+      "name": "Alvin Aju",
+      "rating": 5,
+      "quote": "Overall a decent management team!"
+    }
+  ],
+  "gallery": [
+    "gallery/01.webp",
+    "gallery/02.webp",
+    "gallery/03.webp",
+    "gallery/04.webp",
+    "gallery/d01.webp"
+  ],
+  "url": "https://big-b-events-peringanad.vercel.app"
+}
